@@ -62,7 +62,7 @@ Si Encoche est fermée, Claude Code pose ses questions dans le terminal, comme d
 Encoche n'a ni compte, ni publicité, ni suivi. Chaque autorisation est facultative : sans elle, seule la fonction concernée est inactive.
 
 - Ton agenda, tes rappels, l'image de la caméra et tes copies restent sur ton Mac.
-- Ta voix est transcrite sur ton Mac. Le texte est ensuite envoyé à Claude, par ton Claude Code, pour comprendre ta demande.
+- Ta voix est transcrite sur ton Mac quand il sait le faire en français. Sinon, c'est Apple qui la transcrit. Le texte est ensuite envoyé à Claude, par ton Claude Code, pour comprendre ta demande.
 - Les jauges d'utilisation de Claude demandent l'accès au jeton de Claude Code dans le Trousseau. Il n'est envoyé qu'à Anthropic, et Encoche ne le garde pas.
 - Les pochettes d'album peuvent être cherchées dans le catalogue d'Apple.
 
