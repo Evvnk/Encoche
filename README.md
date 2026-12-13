@@ -10,12 +10,17 @@ L'encoche de ton Mac devient utile : musique, rendez-vous, outils, et suivi de C
 
 - **Musique** : Musique et Spotify, avec la pochette, les commandes, la suite et les morceaux récents.
 - **Agenda et rappels** : tes prochains rendez-vous, avec un bouton pour rejoindre la visio.
+- **Captures d'écran** : elles arrivent dans l'encoche au lieu du Bureau. Sélectionnes-en une ou plusieurs, puis glisse-les où tu veux, copie-les ou envoie-les par AirDrop. À activer dans l'onglet Captures.
 - **Étagère et presse-papiers** : pose des fichiers sur l'encoche, retrouve tes dernières copies.
 - **Outils** : moniteur du Mac, volume par app, nettoyeur, désinstalleur, enregistrement de l'écran (macOS 15 ou plus récent).
 - **Miroir** : un coup d'œil à ta caméra avant une visio.
 - **Batterie** de tes AirPods quand ils se connectent.
 - **Claude Code** : suis tes sessions, réponds aux questions et aux demandes d'autorisation sans quitter ton app.
 - **Voix** : dicte un message WhatsApp ou un mail. Rien ne part sans ton clic.
+- **Liquid Glass** : l'encoche ouverte est en verre (macOS 26 ou plus récent). L'effet se coupe dans la page Apparence.
+- **Fenêtre de réglages** : choisis tes onglets et leur ordre, l'apparence et le comportement, depuis l'icône de la barre des menus › **Ouvrir Encoche…**.
+
+![Captures d'écran et Liquid Glass](captures/captures-ecran.png)
 
 ![Musique](captures/musique.png)
 
@@ -62,6 +67,7 @@ Si Encoche est fermée, Claude Code pose ses questions dans le terminal, comme d
 Encoche n'a ni compte, ni publicité, ni suivi. Chaque autorisation est facultative : sans elle, seule la fonction concernée est inactive.
 
 - Ton agenda, tes rappels, l'image de la caméra et tes copies restent sur ton Mac.
+- Tes captures d'écran restent sur ton Mac, dans Images › Encoche › Captures. Pour les recevoir, Encoche change le dossier des captures de macOS ; l'ancien revient quand tu désactives la fonction.
 - Ta voix est transcrite sur ton Mac quand il sait le faire en français. Sinon, c'est Apple qui la transcrit. Le texte est ensuite envoyé à Claude, par ton Claude Code, pour comprendre ta demande.
 - Les jauges d'utilisation de Claude demandent l'accès au jeton de Claude Code dans le Trousseau. Il n'est envoyé qu'à Anthropic, et Encoche ne le garde pas.
 - Les pochettes d'album peuvent être cherchées dans le catalogue d'Apple.
